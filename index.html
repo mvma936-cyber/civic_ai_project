@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart City Monitoring</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- TOP ICON BAR -->
+<div class="top-icons">
+    <i class="fas fa-phone"> Contact</i>
+    <i class="fas fa-headset"> Support</i>
+    <i class="fas fa-cog"> Settings</i>
+</div>
+
+<div class="form-box">
+
+    <h1>Smart City Monitoring</h1>
+
+    <input type="text" id="country" placeholder="🌍 Enter Country">
+    <input type="text" id="state" placeholder="🏙 Enter State">
+    <input type="text" id="district" placeholder="🏡 Enter District">
+    <input type="text" id="pincode" placeholder="📮 Enter Pincode">
+
+    <input type="email" id="email" placeholder="📧 Enter Email">
+
+    <div id="map" onclick="selectLocation()">📍 Click to Select Location</div>
+
+    <input type="text" id="location" placeholder="Selected Location" readonly>
+
+    <input type="file" id="image">
+
+    <button onclick="submitIssue()">Submit 🚀</button>
+
+    <!-- ADMIN BUTTON BELOW -->
+    <button class="admin-btn" onclick="goToAdmin()">🔐 Admin Login</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
